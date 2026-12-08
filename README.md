@@ -1,5 +1,5 @@
 # Calidad de Software
-# Autor: Eidan Chico
+# Autor: Isaac Betun
 
 Este repositorio tiene como objetivo presentar conceptos básicos sobre la calidad de software, con especial enfoque en la validación de aplicaciones mediante pruebas unitarias y pruebas end-to-end (E2E).
 
