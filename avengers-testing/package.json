@@ -1,5 +1,5 @@
 {
-  "name": "calidad_software_chico_eidan",
+  "name": "calidadsoftware_isaac_betun",
   "version": "1.0.0",
   "description": "Este repositorio tiene como objetivo presentar conceptos básicos sobre la calidad de software, con especial enfoque en la validación de aplicaciones mediante pruebas unitarias y pruebas end-to-end (E2E).",
   "main": "index.js",
@@ -9,15 +9,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Mc-Eidan/calidad_software_Chico_Eidan.git"
+    "url": "git+https://github.com/Isaake20/CalidadSoftware_Isaac_Betun.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Isaac Betun",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/Mc-Eidan/calidad_software_Chico_Eidan/issues"
+    "url": "https://github.com/Isaake20/CalidadSoftware_Isaac_Betun/issues"
   },
-  "homepage": "https://github.com/Mc-Eidan/calidad_software_Chico_Eidan#readme",
+  "homepage": "https://github.com/Isaake20/CalidadSoftware_Isaac_Betun#readme",
   "devDependencies": {
     "jest": "^30.5.2"
   }
